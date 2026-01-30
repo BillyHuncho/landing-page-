@@ -1,0 +1,100 @@
+body{
+    margin: 0px;
+    /* background-image: url(../images/spag.jpg);
+    background-position: 0px -80px; */
+    background-color:burlywood;
+}
+.nav{
+    float: right;
+    padding: 6px 85px;
+}
+.nav a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color:  whitesmoke;
+    font-size: 16px;
+    padding: 8px 25px;
+    font-family: forte;
+}
+.nav a:hover{
+        background-color: thistle;
+        color: black;
+    }
+.btn{
+    float: right;
+    padding: 2px 6px;
+    margin-right: -600px;
+    margin-top: 8px;
+    background-color: peru;
+    font-family: Viner Hand ITC;
+    font-size: 16px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+}
+.btn a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+}
+.btn:hover{
+    background-color: rgb(81, 81, 115);
+    color: white;
+}
+.btn2{
+    float: right;
+    padding: 2px 6px;
+    margin-right: -690px;
+    margin-top: 8px;
+    background-color: peru;
+    font-size: 16px;
+    font-family: Viner Hand ITC;
+    border: 1px solid transparent;
+    border-radius: 10px;
+}
+.btn2 a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+}
+.btn2:hover{
+    background-color: rgb(81, 81, 115);
+    color: white;
+}
+
+img{
+    width: 70px;
+}
+.text{
+    text-align: center;
+
+}
+.text #bb{
+    color:cornflowerblue;
+    font-size: 150px;
+    font-family: Pristina;
+    /* margin-top: 30px; */
+    text-transform: uppercase;
+}
+.text p{
+    color: black;
+    font-size: 50px;
+    font-family: jokerman;
+    margin-top: -150px;
+
+}
+.text span{
+    font-family: jokerman;
+    font-size: 250px;
+    text-transform: lowercase;
+}
+.text img{
+    /* background-color: black; */
+    width: 100px;
+    padding: 6px 8px;
+    margin-top: -100px;
+}
+.imgbox1 img{
+    float: left;
+    margin-top: -450px;
+    width: 550px;
+}
